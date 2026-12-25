@@ -1,0 +1,20 @@
+{
+  "company": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA Private Limited",
+  "filings": [
+    {
+      "id": "Y2023",
+      "form": "Accounts",
+      "filed": "2024-10-01",
+      "financial_year": "2023-24",
+      "unit": "lakhs",
+      "revenue": 33,
+      "profit": 2
+    },
+    {
+      "id": "D",
+      "form": "Director joined",
+      "filed": "2023-05-01",
+      "name": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+    }
+  ]
+}
