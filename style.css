@@ -1,0 +1,198 @@
+/* Colours used across the page */
+:root {
+  --text: #14213d;
+  --muted: #5b6475;
+  --line: #d9dee8;
+  --soft: #f3f6fb;
+  --blue: #1d4ed8;
+  --red: #b42318;
+  --amber: #8a4b00;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ---------- Phone first ---------- */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--text);
+  background: #ffffff;
+}
+
+main {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 16px;
+  overflow-wrap: anywhere; /* long names wrap */
+}
+
+h1 {
+  font-size: 1.7rem;
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+
+h2 {
+  font-size: 1.3rem;
+}
+
+h3 {
+  font-size: 1.05rem;
+}
+
+#status {
+  margin-top: 0;
+  color: var(--muted);
+}
+
+#status.error {
+  color: var(--red);
+}
+
+section {
+  border-top: 1px solid var(--line);
+  padding: 12px 0 20px;
+}
+
+/* Upload */
+.upload {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+
+.upload input {
+  display: block;
+  max-width: 100%;
+  margin-top: 4px;
+}
+
+summary {
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+/* Summary */
+.story {
+  font-size: 1.25rem;
+  line-height: 1.4;
+  font-weight: 600;
+  max-width: 40em;
+}
+
+.facts {
+  display: grid;
+  gap: 8px;
+}
+
+.facts div {
+  background: var(--soft);
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.facts span {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.facts strong {
+  font-size: 1.3rem;
+}
+
+/* Chart row: year, bar, value */
+.row {
+  display: grid;
+  grid-template-columns: 4.2rem 1fr 6.8rem;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.bar {
+  height: 16px;
+  min-width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: var(--blue);
+}
+
+.bar.loss {
+  background: var(--red);
+}
+
+/* Timeline */
+article {
+  border-left: 3px solid var(--blue);
+  padding-left: 14px;
+  margin-bottom: 24px;
+}
+
+article h3,
+article p {
+  margin: 4px 0;
+}
+
+article ul {
+  padding-left: 18px;
+  margin: 4px 0;
+}
+
+.missing {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.check {
+  display: inline-block;
+  margin-left: 8px;
+  color: var(--amber);
+  font-weight: bold;
+}
+
+/* Data notes */
+#notes {
+  padding-left: 18px;
+  max-width: 50em;
+}
+
+#notes li {
+  margin-bottom: 8px;
+}
+
+#about-data:target {
+  background: #fff7e6;
+}
+
+/* ---------- Laptop ---------- */
+@media (min-width: 800px) {
+  main {
+    padding: 32px;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  .facts {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  #charts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 40px;
+  }
+
+  #charts p {
+    grid-column: 1 / -1; /* footnote spans both columns */
+  }
+}

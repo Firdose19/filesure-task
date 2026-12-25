@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Company story</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1 id="company-name">Company story</h1>
+      <p id="status" role="status">Loading filings...</p>
+      <label class="upload">
+        Check another filings file (.json)
+        <input type="file" id="file-input" accept=".json,application/json">
+      </label>
+    </header>
+
+    <div id="report" hidden>
+
+    <section>
+      <h2>Summary</h2>
+      <div id="summary"></div>
+    </section>
+
+    <section>
+      <h2>Revenue and profit</h2>
+      <div id="charts"></div>
+    </section>
+
+    <section>
+      <h2>Year by year</h2>
+      <div id="timeline"></div>
+    </section>
+
+    <section id="about-data">
+      <h2>About this data</h2>
+      <ul id="notes"></ul>
+    </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
